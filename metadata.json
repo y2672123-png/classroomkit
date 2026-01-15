@@ -1,0 +1,5 @@
+{
+  "name": "Classroom Toolkit",
+  "description": "학교 교실에서 유용한 4가지 도구(QR 생성, 랜덤 뽑기, 타이머, 주사위)를 제공하는 복합 웹 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
